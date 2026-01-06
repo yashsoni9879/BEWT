@@ -1,0 +1,13 @@
+ It is a JSON file that contains all details about your project such as: 
+ project
+ name
+ version
+ dependencies (libraries you install using npm), scripts (commands like start, dev)
+ author
+ license
+ project settings
+
+ type of packagess
+ standard package
+ third-party package
+ system package 

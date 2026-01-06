@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const n=parseInt(prompt("Enter a number to check armstrong or not : "))
+
+        let sum=0,temp=n,digit,m=n,count=0 ;
+
+        while(m!=0)
+    {
+        count++;
+        console.log(count);
+        m=Math.floor(m/10);
+    }
+        while(temp!=0)
+    {
+        digit=temp%10;
+        sum+=digit**count;
+        temp=Math.floor(temp/10);
+    }
+    if(sum==n)
+        document.write(n+" is an Armstrong number");
+    else
+        document.write(n+" is not an Armstrong number");
+
+    </script>
+</body>
+</html>

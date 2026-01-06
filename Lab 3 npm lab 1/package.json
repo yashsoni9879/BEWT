@@ -1,0 +1,19 @@
+{
+  "name": "npm_demo",
+  "version": "1.0.0",
+  "description": "demo",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Yash",
+  "license": "ISC",
+  "keywords": [],
+  "dependencies": {
+    "body-parser": "^2.2.1",
+    "cookie": "^1.1.1",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "yash": "^1.0.0"
+  }
+}

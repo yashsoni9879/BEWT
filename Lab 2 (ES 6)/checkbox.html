@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="checkbox" value="101" class="roll">101
+    <input type="checkbox" value="102" class="roll">102
+    <input type="checkbox" value="103" class="roll">103
+
+    <p>Selected Values:</p>
+
+
+    <script>
+        let select="";
+        let checkboxes=document.getElementsByClassName('roll');
+        for(let checkbox of checkboxes)
+        {
+            checkbox.addEventListener('change',(e)=>{
+                select="";
+                for(let cb of checkboxes)
+                {
+                    if(cb.checked)
+                    {
+                        select+=cb.value+" , ";
+                    }
+                }
+                document.querySelector('p').innerText="Selected Values: "+select;
+            });
+        }
+
+        
+    </script>
+</body>
+</html>

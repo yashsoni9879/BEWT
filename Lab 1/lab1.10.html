@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+
+      const n1 = parseInt(prompt("Enter a number  : "));
+      const n2 = parseInt(prompt("Enter a number  : "));
+
+      let min;
+
+      if(n1<n2)
+      {
+        min=n1;
+      }
+      else
+      {
+        min=n2;
+      }
+      for(i=1;i<=min;i++)
+    {
+        if(n1%i==0 && n2%i==0)
+        {
+            var gcd=i;
+        }
+    }
+    document.write("GCD of "+n1+" and "+n2+" is "+gcd);
+
+    </script>
+  </body>
+</html>
